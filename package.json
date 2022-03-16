@@ -24,9 +24,9 @@
   "scripts": {
     "generate": "node generate.js",
     "prestart": "node generate.js",
-    "start": "react-scripts start",
-    "build": "npm run generate && react-scripts build",
-    "start:prod": "serve -s build",
+    "start": "node init && react-scripts start",
+    "build": "node init && npm run generate && react-scripts build",
+    "start:prod": "node init && serve -s build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
